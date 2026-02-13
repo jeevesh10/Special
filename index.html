@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Someone Special 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts Background -->
+<div id="heartBackground"></div>
+
+<!-- Audio -->
+<audio id="song1" loop>
+    <source src="song1.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="song2" loop>
+    <source src="song2.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SCREEN 1 -->
+<section id="screen1" class="screen active">
+    <h1>Happy Valentine's Day 💘</h1>
+    <button id="shayariBtn">Read Shayari 💌</button>
+    <div id="shayariContainer"></div>
+    <button id="unlockBtn" class="hidden">Unlock Surprise 💖</button>
+</section>
+
+<!-- SCREEN 2 -->
+<section id="screen2" class="screen hidden">
+
+    <div class="poetry-box">
+        <h2>For Someone Truly Special 💖</h2>
+        <p id="poetryText"></p>
+    </div>
+
+    <button id="photoBtn" class="hidden">See Memories 📸</button>
+
+    <div id="photoGallery" class="hidden">
+        <div class="carousel">
+            <div class="memory-card">
+                <div class="memory-front">
+                    <img src="photo1.jpg" class="memory">
+                </div>
+                <div class="memory-back">
+                    <p class="quote-text"></p>
+                </div>
+            </div>
+            <div class="memory-card">
+                <div class="memory-front">
+                    <img src="photo2.jpg" class="memory">
+                </div>
+                <div class="memory-back">
+                    <p class="quote-text"></p>
+                </div>
+            </div>
+            <div class="memory-card">
+                <div class="memory-front">
+                    <img src="photo3.jpg" class="memory">
+                </div>
+                <div class="memory-back">
+                    <p class="quote-text"></p>
+                </div>
+            </div>
+            <div class="memory-card">
+                <div class="memory-front">
+                    <img src="photo4.jpg" class="memory">
+                </div>
+                <div class="memory-back">
+                    <p class="quote-text"></p>
+                </div>
+            </div>
+            <div class="memory-card">
+                <div class="memory-front">
+                    <img src="photo5.jpg" class="memory">
+                </div>
+                <div class="memory-back">
+                    <p class="quote-text"></p>
+                </div>
+            </div>
+            <div class="memory-card">
+                <div class="memory-front">
+                    <img src="photo6.jpg" class="memory">
+                </div>
+                <div class="memory-back">
+                    <p class="quote-text"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
